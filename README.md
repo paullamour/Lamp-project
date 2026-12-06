@@ -1,4 +1,6 @@
-## Design Development Process
+## Moiré Lampshade
+
+### Design Development Process
 
 I wanted to see if I could change the shade pattern just by turning part of the lampshade. I started with a single cardboard disc covered in a regular grid of holes. When I placed it over the light, it projected a circle of evenly spaced dots. Adding a second disc with the same grid gave me a way to change that projection by hand.
 
